@@ -45,6 +45,11 @@ CODSOFT_TASK1/
 │
 └── frontend/
     ├── public/
+    ├── screenshots/
+    │   ├── home.png
+    │   ├── features.png
+    │   ├── dashboard.png
+    │   └── tasks.png
     ├── src/
     │   ├── assets/
     │   ├── App.jsx
@@ -127,7 +132,7 @@ The main landing page of TaskFlow, designed with a modern interface to help user
 
 ### 2. Features Section
 
-Highlights the key features of TaskFlow, including task organization, progress tracking, and productivity.
+Highlights the key features of TaskFlow, including task organization and productivity tracking.
 
 ![TaskFlow Features](frontend/screenshots/features.png)
 
@@ -142,8 +147,7 @@ A productivity dashboard displaying total tasks, completed tasks, pending tasks,
 The task management section where users can add, edit, delete, search, filter, and complete tasks.
 
 ![TaskFlow My Tasks](frontend/screenshots/tasks.png)
-<!-- Upload tasks.png here -->
-![TaskFlow My Tasks](screenshots/tasks.png)
+
 ## 🎯 Internship Details
 
 - **Organization:** CODSOFT
