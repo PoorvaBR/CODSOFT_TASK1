@@ -120,26 +120,28 @@ Open the frontend URL shown in your terminal, usually:
 ## 📸 Application Screenshots
 
 ### 1. Home Page
+
 The main landing page of TaskFlow, designed with a modern interface to help users stay productive.
 
-![Uploading WhatsApp Image 2026-12-11 at 8.24.51 PM.jpeg…]()
-
+![TaskFlow Home Page](frontend/screenshots/home.png)
 
 ### 2. Features Section
+
 Highlights the key features of TaskFlow, including task organization, progress tracking, and productivity.
 
-<!-- Upload features.png here -->
-![TaskFlow Features](screenshots/features.png)
+![TaskFlow Features](frontend/screenshots/features.png)
 
 ### 3. Dashboard
+
 A productivity dashboard displaying total tasks, completed tasks, pending tasks, and overall progress.
 
-<!-- Upload dashboard.png here -->
-![TaskFlow Dashboard](screenshots/dashboard.png)
+![TaskFlow Dashboard](frontend/screenshots/dashboard.png)
 
 ### 4. My Tasks
+
 The task management section where users can add, edit, delete, search, filter, and complete tasks.
 
+![TaskFlow My Tasks](frontend/screenshots/tasks.png)
 <!-- Upload tasks.png here -->
 ![TaskFlow My Tasks](screenshots/tasks.png)
 ## 🎯 Internship Details
